@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Kids Stars</title>
+  <meta name="description" content="Gold stars for Rachel, Charlie and Harvey. Ten gold stars earns a big red star.">
+  <meta name="theme-color" content="#DCEFFB">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Kids Stars">
+  <meta name="application-name" content="Kids Stars">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="icon" href="icons/icon-192.png" sizes="192x192">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header class="top">
+      <svg class="top-star" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><use href="#goldStar"/></svg>
+      <h1>Kids Stars</h1>
+      <svg class="top-star" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><use href="#goldStar"/></svg>
+    </header>
+    <p class="intro">Tap <strong>+ Gold star</strong> when a job is done. 10 gold stars earn a big red star!</p>
+    <div id="kids" class="kids"></div>
+    <p class="foot">Stars save by themselves on this phone.</p>
+  </main>
+
+  <div id="confirm" class="confirm" hidden role="dialog" aria-modal="true" aria-labelledby="confirmTitle" aria-describedby="confirmText">
+    <div class="confirm-box">
+      <h2 id="confirmTitle">Reset stars?</h2>
+      <p id="confirmText"></p>
+      <div class="confirm-actions">
+        <button type="button" id="confirmCancel" class="btn btn-cancel">Cancel</button>
+        <button type="button" id="confirmOk" class="btn btn-reset-ok">Yes, reset</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="celebrate" class="celebrate" hidden aria-hidden="true"></div>
+  <p id="announce" class="sr-only" role="status" aria-live="polite"></p>
+
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <defs>
+      <symbol id="starShape" viewBox="0 0 100 100">
+        <path d="M50 4 61.8 36.2 96 37.2 68.8 58 78.8 91 50 71.4 21.2 91 31.2 58 4 37.2 38.2 36.2Z" stroke-linejoin="round" stroke-width="6"/>
+      </symbol>
+      <symbol id="goldStar" viewBox="0 0 100 100">
+        <path d="M50 4 61.8 36.2 96 37.2 68.8 58 78.8 91 50 71.4 21.2 91 31.2 58 4 37.2 38.2 36.2Z" stroke-linejoin="round" stroke-width="6" fill="#FFC72C" stroke="#E0A100"/>
+      </symbol>
+      <symbol id="redStar" viewBox="0 0 100 100">
+        <path class="redpath" d="M50 4 61.8 36.2 96 37.2 68.8 58 78.8 91 50 71.4 21.2 91 31.2 58 4 37.2 38.2 36.2Z" stroke-linejoin="round" stroke-width="6" fill="#E0312B" stroke="#A81E19"/>
+      </symbol>
+    </defs>
+  </svg>
+  <script src="app.js"></script>
+</body>
+</html>
